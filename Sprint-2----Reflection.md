@@ -1,1 +1,2 @@
+The time of Sprint 2: **3.16 -- 3.30**
 In sprint 2, we have realized the basic functions of the software, such as login and registration, mall function and user center function. We also encountered more difficult problems, such as process deadlock. However, through access to information, the problem has been solved.
