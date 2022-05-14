@@ -1,2 +1,2 @@
-The time of Sprint 3: ** 4.1 -- 4.20**
+The time of Sprint 3: ** 4.1 -- 4.20 **
 In sprint 3, our group realizes the functions of change information, appointment, feedback and manager module. Optimize the user interface of the web end and mobile end.
